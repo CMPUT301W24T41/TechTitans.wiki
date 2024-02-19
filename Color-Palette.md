@@ -1,0 +1,6 @@
+![Color Hunt Palette eef5ffb4d4ff86b6f6176b87](https://github.com/CMPUT301W24T41/TechTitans/assets/95109705/01166207-fc66-43a1-a178-b515d344f143)
+
+EEF5FF
+B4D4FF
+86B6F6
+176B87
