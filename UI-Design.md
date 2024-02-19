@@ -1,21 +1,18 @@
 **# Improved and Comprehensible UI**
 -----------------------------------------
 ## I have also divided the Storyboard Sequences by 3 sections, 
-### Section 1-Attendee, 
-### Section 2-Organizer,
-### Section 3-Admin.
 
 **## Entire User Interface Mockups and Storyboard Sequences:**
 
 ![Entire Project](https://github.com/CMPUT301W24T41/TechTitans/assets/95109705/aa4624c2-92d1-4607-8fd3-d94b61be88ec)
 
-**## Section 1-Attendee**
+### Section 1-Attendee, 
 ![Section 1-Attendee](https://github.com/CMPUT301W24T41/TechTitans/assets/95109705/07c8f8c2-b232-43c1-9025-797e23197773)
 
-**## Section 2-Organizer**
+### Section 2-Organizer,
 ![Section 2-Organizer](https://github.com/CMPUT301W24T41/TechTitans/assets/95109705/54c97f6d-e9e4-4f20-9561-f813124c3d85)
 
-**## Section 3-Admin**
+### Section 3-Admin.
 ![Section 3-Admin](https://github.com/CMPUT301W24T41/TechTitans/assets/95109705/ab7791c7-47d4-4ad1-96c0-839e050dbff4)
 
 
