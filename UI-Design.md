@@ -1,4 +1,8 @@
 **# Improved and Comprehensible UI**
+
+![Improved UI](https://github.com/CMPUT301W24T41/TechTitans/assets/95109705/423f2a1d-53ed-4339-87c4-6324d3c6e3c9)
+
+
 -----------------------------------------
 ## I have also divided the Storyboard Sequences by 3 sections, 
 
