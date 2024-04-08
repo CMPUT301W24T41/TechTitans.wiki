@@ -1,0 +1,1 @@
+![UML Diagram](https://raw.githubusercontent.com/CMPUT301W24T41/TechTitans/d3440d57ed2ceabf7ea233de6cad58cc3f6adddc/doc/UML.svg)
