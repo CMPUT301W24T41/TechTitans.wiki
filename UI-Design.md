@@ -1,3 +1,7 @@
+**# Final UI**
+
+![UI_Final](https://github.com/CMPUT301W24T41/TechTitans/assets/95109705/5cf15b37-359c-4325-8e3c-0f485c493d6e)
+
 **# Improved and Comprehensible UI**
 
 ![Improved UI](https://github.com/CMPUT301W24T41/TechTitans/assets/95109705/423f2a1d-53ed-4339-87c4-6324d3c6e3c9)
